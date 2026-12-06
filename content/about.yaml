@@ -1,0 +1,37 @@
+title: Who I Am
+intro: Some things I've done, some things I love doing, and some things I hope to do.
+
+# Put images in the images/ folder and reference them as images/filename.jpg
+# photos is optional for each section.
+# position (optional) shifts the crop in multi-photo rows, e.g. "center 40%".
+sections:
+  - title: Running
+    text: >
+      What I enjoy most about running is the time I get to be alone with my thoughts with nothing to distract me.
+    photos:
+      - src: images/run1.jpg
+        caption: My first marathon
+        position: center top   # crop position; lower % = more room above (0%/top is the max)
+      - src: images/run2.jpg
+        caption: Early morning run in Norway
+  - title: Hockey
+    text: >
+      I played for 10 years, from elementary school to the end of high school.
+    photos:
+      - src: images/hockey.jpeg
+        caption: A picture from my senior season!
+  - title: Music
+    text: >
+      I played tuba in my high school's marching band and wind ensemble. I also have played the piano since I was 6.
+    photos:
+      - src: images/band.jpg
+        caption: Tuba section photo after getting 3rd at state finals
+  - title: Planes
+    text: >
+      I've been an avgeek for as long as I can remember. My dream is to ride in the upper deck of a 747.
+    photos:
+      - src: images/planespotting.jpg
+        caption: Planespotting at DTW
+  - title: Other stuff
+    text: >
+      Roblox, History, Politics, Wikipedia rabbitholes, SpongeBob

@@ -1,0 +1,96 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 2rem 1.25rem;
+  background: #fff;
+  color: #000;
+  font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+a { color: #000; }
+a:hover { color: #555; }
+
+h1 { font-size: 2.2rem; margin: 2rem 0 1rem; }
+h2 { font-size: 1.3rem; margin: 0 0 0.75rem; }
+p { margin: 0 0 1rem; }
+
+/* Nav + socials rows */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+.row a { text-decoration: none; color: #888; }
+.row a:hover, nav a[aria-current="page"] {
+  color: #000;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #ddd;
+}
+
+/* Segmented sections */
+.block {
+  border-top: 1px solid #ddd;
+  padding: 1.5rem 0 0;
+  margin-top: 2rem;
+}
+.block > :last-child { margin-bottom: 0; }
+/* intro text right before the first divider: let the section's own margin set the gap */
+main > p:has(+ .block) { margin-bottom: 0; }
+.block.compact { padding: 0.75rem 0 0; margin-top: 0.75rem; }
+/* keep the footer gap equal to the gap between compact sections */
+main:has(> .compact:last-child) + footer { margin-top: 0.75rem; }
+.block.compact p { margin-bottom: 0.5rem; }
+.item { margin-bottom: 1.25rem; }
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.item p { margin: 0.25rem 0 0; }
+
+.muted { color: #666; }
+.small { font-size: 0.85rem; }
+
+/* Photo + run grids */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+figure { margin: 0; }
+img { width: 100%; height: auto; display: block; }
+/* Multi-photo rows: same shape so tops, bottoms and captions line up */
+.aligned img { aspect-ratio: 4 / 5; object-fit: cover; }
+figcaption { font-size: 0.9rem; color: #666; margin-top: 0.3rem; }
+
+/* Run cards */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+.card img { margin-bottom: 0.5rem; aspect-ratio: 16 / 9; object-fit: cover; }
+.card p { margin: 0.4rem 0 0; }
+
+/* Home headshot */
+.headshot {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: center 25%; /* lower = more room above head */
+  margin-top: 2rem;
+}
+.headshot + h1 { margin-top: 1rem; }

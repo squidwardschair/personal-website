@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ site.name }}{% endblock %}
+{% block content %}
+<h1>{{ page.title }}</h1>
+{% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
+{% for section in page.sections %}
+<section class="block">
+  <h2>{{ section.title }}</h2>
+  {% if section.text %}<p>{{ section.text }}</p>{% endif %}
+  {% if section.photos %}
+  <div class="grid{% if section.photos|length > 1 %} aligned{% endif %}">
+    {% for photo in section.photos %}
+    <figure>
+      <img src="{{ photo.src }}" alt="{{ photo.caption or '' }}" loading="lazy"{% if photo.position %} style="object-position: {{ photo.position }}"{% endif %}>
+      {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endfor %}
+{% endblock %}

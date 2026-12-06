@@ -1,0 +1,37 @@
+title: My Favorite Runs
+intro: A few runs that stuck with me.
+
+# Each run becomes a card. Every field except name is optional.
+# photo: a picture or a screenshot of the route map, saved in images/
+# link: e.g. the Strava activity page
+runs:
+  - name: First Marathon
+    date: Apr. 2026
+    location: Kalamazoo, MI
+    distance: 26.2 mi
+    photo: images/route-1.png
+    description: An unforgettable experience
+  - name: First Half Marathon
+    date: Mar. 2026
+    location: Milford, MI
+    distance: 13.1 mi
+    photo: images/route-2.png
+    description: It was absolutely pouring
+  - name: ITC Trail
+    date: Mar. 2026
+    location: Novi, MI
+    distance: 8 mi
+    photo: images/route-3.png
+    description: My beloved hometown trail
+  - name: Along the Huron
+    date: Dec. 2026
+    location: Ann Arbor, MI
+    distance: 5 mi
+    photo: images/route-4.png
+    description: There's 2 really big hills
+  - name: Longish run
+    date: Mar. 2026
+    location: Bloomfield, MI
+    distance: 15 mi
+    photo: images/route-5.png
+    description: So many lakes...

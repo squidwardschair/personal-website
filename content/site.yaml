@@ -1,0 +1,22 @@
+# Shared across every page.
+name: Hudson Zhao
+
+# Top navigation row. href must match the generated file names.
+nav:
+  - label: Home
+    href: index.html
+  - label: Things I Believe
+    href: beliefs.html
+  - label: Who I Am
+    href: about.html
+  - label: Favorite Runs
+    href: runs.html
+
+# Bottom socials row. Add/remove freely.
+socials:
+  - label: GitHub
+    url: https://github.com/squidwardschair
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/zhao-hudson
+  - label: Email
+    url: mailto:hudsonz@umich.edu

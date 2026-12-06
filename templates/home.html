@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+{% if page.headshot %}<img class="headshot" src="{{ page.headshot }}" alt="{{ site.name }}">{% endif %}
+<h1>{{ site.name }}</h1>
+{% for p in page.intro %}
+<p>{{ p|links }}</p>
+{% endfor %}
+
+{% for section in page.sections %}
+<section class="block">
+  <h2>{{ section.title }}</h2>
+  {% for item in section['items'] %}
+  <div class="item">
+    <div class="item-head">
+      <strong>{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</strong>
+      {% if item.dates %}<span class="muted">{{ item.dates }}</span>{% endif %}
+    </div>
+    {% if item.role %}<div class="muted">{{ item.role }}</div>{% endif %}
+    {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

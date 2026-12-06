@@ -1,0 +1,31 @@
+# Headshot shown at the top of the home page. Put the file in images/.
+headshot: images/headshot.jpg
+
+# Each entry in intro is one paragraph. Links: [link text](url)
+intro:
+  - >
+    Hi! I am a Computer Science and Mathematics student at the University of Michigan. I am currently a member of the Agentic Infrastructure Team for the Athey Lab, where I work on building AI orchestration pipelines for genomics research.
+  - >
+    I am also the founder and developer of SAT Slayer, a free online SAT studying platform. SAT Slayer has expanded access to SAT prep for 12,000 students and counting, and over 1 million questions have been answered on the platform!
+  - >
+    Some of my professional interests include software development, AI, machine learning, and automated tooling. Learn more about my personal interests [here](about.html).
+
+# Each section becomes a separated block on the home page.
+# Every item field except name is optional.
+sections:
+  - title: Experience
+    items:
+      - name: Athey Lab - Agentic Infrastructure Team
+        role: Undergraduate Research Assistant
+        dates: Fall 2026 – Present
+        description: Built a virtual library that collects research articles shared in the lab's Slack channels onto a single webpage where researchers can search and filter them. Extracted metadata and key findings from each article and imported them into the lab's agentic Single Source of Truth, so lab members can chat with AI tools about the papers and get answers grounded in the source material.
+        link: https://atheylab.com/
+
+  - title: Projects
+    items:
+      - name: SAT Slayer
+        description: A free online SAT studying platform featuring 4,000+ official practice problems, custom drills, advanced analytics, and more.
+        link: https://satslayer.org
+      - name: Pandas Bot
+        description: A multi-purpose Discord bot to play games (Sokoban, Wordle, Connect 4, WorLdle, Chess) or run fun commands (make GIFs, see where the ISS is, read Reddit stories).
+        link: https://github.com/squidwardschair/pandasbot

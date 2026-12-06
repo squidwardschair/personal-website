@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ site.name }}{% endblock %}</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="row">
+    {% for link in site.nav %}
+    <a href="{{ link.href }}"{% if link.href == current %} aria-current="page"{% endif %}>{{ link.label }}</a>
+    {% endfor %}
+  </nav>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="row">
+    {% for s in site.socials %}
+    <a href="{{ s.url }}"{% if not s.url.startswith('mailto:') %} target="_blank" rel="noopener"{% endif %}>{{ s.label }}</a>
+    {% endfor %}
+  </footer>
+</body>
+</html>
