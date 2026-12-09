@@ -15,6 +15,10 @@ intro:
 sections:
   - title: Experience
     items:
+      - name: Amazon
+        role: Incoming Jr. Software Development Engineer
+        dates: Starting January 2027
+        link: https://amazon.com/  
       - name: Athey Lab - Agentic Infrastructure Team
         role: Undergraduate Research Assistant
         dates: Fall 2026 – Present

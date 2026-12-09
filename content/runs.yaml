@@ -35,3 +35,9 @@ runs:
     distance: 15 mi
     photo: images/route-5.png
     description: So many lakes...
+  - name: Mountains and rivers
+    date: Jun. 2026
+    location: Gudvangen, MI
+    distance: 6 mi
+    photo: images/route-6.png
+    description: Breathtaking views
